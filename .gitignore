@@ -5,3 +5,7 @@ build/
 .swiftpm/
 *.xcodeproj/
 .cache/
+
+# Local secrets: never commit env files (token audit 2026-12)
+.env*
+!.env.example
